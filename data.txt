@@ -1,0 +1,5 @@
+Cheese Bacon Burger,8.99
+Cheese Fries,2.99
+10 pc Chicken Nuggets,7.49
+Pop,1.99
+Chicken Sandwich,9.88

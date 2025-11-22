@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: bisque;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    margin: 10px 0;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+td, th {
+    border: 1px solid rgb(255, 0, 0);
+    padding: 10px;
+}
+
+.menu {
+    background-color: bisque;
+}
+
+input[type="text"] {
+    width: 90%;
+    padding: 6px;
+}
+
+input[type="submit"] {
+    padding: 10px 20px;
+}
+img { max-width: 100%; height: auto; }
